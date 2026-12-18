@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "jest",
     "dev": "webpack serve --open --config webpack.dev.js",
     "build": "webpack --config webpack.prod.js"
   },
@@ -13,11 +13,13 @@
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "@babel/preset-env": "^7.29.20",
     "@eslint/js": "^10.0.1",
     "css-loader": "^7.1.5",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "globals": "^17.15.0",
+    "jest": "^30.5.2",
     "prettier": "3.10.2",
     "style-loader": "^4.0.0",
     "webpack": "^5.113.0",
